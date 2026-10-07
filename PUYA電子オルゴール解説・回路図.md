@@ -1,4 +1,6 @@
 
+Welcome to the PUYA_orgel_SW_BTL wiki!
+
 🧸 PUYAマイコン搭載 電子オルゴール基板 (SW_BTL)
 
 本プロジェクトは先達の修理事例をリサーチし、その成果を共有する精神に基づき公開されています。安価なマイコン PY32F002A を使用し、外部メモリを実装しないことで省スペースと超低コスト化を追求した電子オルゴールプロジェクトです。各地のドクターが修理やカスタマイズに活用できるよう、回路図やソースコードが公開されています。
@@ -18,5 +20,87 @@
 
 📂 リポジトリの構成 (格納ファイル案内)
 
-階層化された主要なフォルダやファイルの概要です。
-詳細なファイル構成や回路図、改訂履歴、参考文献などの詳細情報については、GitHub Repositoryをご参照ください。
+本リポジトリには、開発元である `orgel1_4` パッケージをベースとした以下のプログラムおよび設計データが格納されています。
+
+| フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
+| :---- | :--- | :--- |
+| **PUYA_orgel_GRADUATE_F002A** | PUYA電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ、共通ファイル置き場 |
+| ├── **orgel_GRADUATE_F002A_8/** | 8ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
+| ├── **orgel_GRADUATE_F002A_16/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
+| ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
+| └── **tool_voice/** | 音声データの変換・処理用ツール群 | `txt2asm`、`txt2c`、`wav2hex`、`wav2txt` 等と出力（Release） |
+| └── **voice_Mirrorna/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
+| └── **voiceS_GRADUATE/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
+| **apl_xxxx.c** | プロジェクト共通のアプリ機能ソースコード | アプリ機能別の処理ロジック |
+| **common.c** | プロジェクト共通のコア処理ソースコード | 各ピン仕様共通の処理ロジック |
+| **dev_xxxx.c** | 共通化のためのデバイス設定ソースコード | デバイス別の処理ロジック |
+| **effect_XXXX.asm** | 内蔵効果音のソースデータ | `effect_BLINKER.asm`、`effect_KANE.asm` など |
+| **enve_XXXX.asm** | オルゴール曲の減衰波形データ | `enve_EXP.asm`、`enve_TREMOLO.asm`、`enve_VIB.asm` など |
+| **func_xxxx.c** | プロジェクト共通の操作処理ソースコード | 操作別の処理ロジック |
+| **onpu_XXXX.asm** | オルゴール曲の音符データ群 | `onpu_ANPANMAN.asm` 〜 `onpu_FURUSATO.asm` など多数の楽曲データ |
+| **song_XXXX.asm** | オルゴール曲の設定ファイル群 | `song_ANPANMAN.asm` 〜 `song_FURUSATO.asm` など多数の楽曲データ |
+| **voice_XXXX.c** | 内蔵音声のソースデータ | `voice_WAN.c`、`voice_DAME.c`、`voice_CHIKO.c` などの短い音声データ |
+| **wave_XXXX.asm** | オルゴール曲の音源波形データ | `wave_SIN14.asm`、`wave_RING3.asm`、`wave_SHEPARD.asm` など |
+
+---
+
+## 📊 回路図・基板レイアウト・プロトタイプ
+
+新人ドクターを迎えてマイコン換装の技術も次世代への承継を念頭に、我流のやり方を見直しました。
+初心者でも簡単に無料で新しい部品を使った回路が作れる「EasyEDA」というオンラインソフトと、日本語での導入チュートリアルを見つけました。
+部品ライブラリに PY32F002A あり、基板レイアウトの練習がてら、オリジナル基板の発注までを一気通貫で体験してみました。
+
+### ⚙ 回路図 (Circuit Schematic)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5d061bb9-e4ac-4426-93e8-1664690587ff" alt="回路図 (Circuit Schematic)" width="80%">
+  <br>
+  <em>▲ orgel_SW_F002A_16_SPI_BTL 回路図</em>
+</p>
+
+<br>
+
+### 🗺 基板レイアウト (PCB Layout)
+
+<p align="center">
+  <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
+  <img src="https://github.com/user-attachments/assets/3101e27d-fae7-4372-b90f-15231294b6f4" alt="基板レイアウト 表面" width="45%">
+  <br>
+  <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
+  <br>
+  <br>
+  <img src="https://github.com/user-attachments/assets/6c5a0c45-e1ec-46af-b31e-a2c19670691d" alt="基板レイアウト 裏面" width="45%">
+  <br>
+  <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
+  <br>
+</p>
+
+### 💡 プロトタイプで面実装（SMD）の練習
+1. **手はんだ付けの練習**: 表面実装IC（PY32等）のはんだ付けには、フラックスを活用するのがコツです。
+2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
+<img src="https://github.com/user-attachments/assets/b5408cc8-f927-4564-9822-16aa7b7236d5" alt="261004_GRADUATE (0)" width="30%">
+ <img src="https://github.com/user-attachments/assets/918297a7-33f5-4bb5-ad27-0e0875e74cf3" alt="261004_SNOW_MIKU" width="30%">
+ <img src="https://github.com/user-attachments/assets/e397bdcd-33c8-4351-b9df-66618970af80" alt="261004_GRADUATE (1)" width="30%">
+
+---
+
+## 🔄 改訂履歴 (Change Log)
+
+<details>
+<summary>クリックして詳細を展開 / Click to view details</summary>
+
+### 📄 更新情報
+- **2026/10/05 (Rev 1.2)**: `voiceS_GRADUATE` プロジェクトのカスタムフォルダを公開。一部バグ修正とアップデート。
+- **2026/10/03**: 初版リリース。SW1、CdS、CVD0によるトリガー動作確認。SPI-ADPCMサポート。
+
+</details>
+
+---
+
+## 📄 参考文献・リンク
+*※外部サイトは Ctrl（MacはCmd）キーを押しながらクリックすると別タブで開けます。*
+
+- **開発者ブログ**: [PUYA電子オルゴールVer1_4 (ADPCMをサポート) - 名張市つつじが丘おもちゃ病院 ↗](https://tutujith.blog.fc2.com/blog-entry-1077.html)
+- **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ） ↗](https://blog.canpan.info/charts/archive/527)
+- **実機動作動画**: [YouTube 動作確認動画 ↗](https://youtu.be/FwJ6YM8uWrc222)
+- **開発環境・基板設計ツール**: Keil MDK uVision5 / EasyEDA STD / JLCPCB
+- **EasyEDA チュートリアル**: [ 日本語での導入チュートリアル ↗ ](https://youtu.be/f1jv_B2dU3c?si=TX5pJxuUM355UPdr)
