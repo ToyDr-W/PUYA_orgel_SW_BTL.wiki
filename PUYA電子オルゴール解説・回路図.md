@@ -80,16 +80,14 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
   <br>
 </p>
+<img width="1080" height="1080" alt="260930_prototype" src="https://github.com/user-attachments/assets/65468f8d-1609-4c43-92fb-1ea15366466a" />
+<img width="960" height="720" alt="260930_prototype" src="https://github.com/user-attachments/assets/e7f65155-3a3e-41f7-acee-d145ba4721b1" />
 
-
-### 💡 プロトタ
-<img width="791" height="736" alt="orgel_SW_F002A_8_BTL_pcb (3)" src="https://github.com/user-attachments/assets/1dcc09d1-b760-42a4-a1a4-fe760be0ac2b" />
-イプで面実装（SMD）の練習
+### 💡 プロトタイプで面実装（SMD）の練習
 1. **手はんだ付けの練習**: 表面実装IC（PY32等）のはんだ付けには、フラックスを活用するのがコツです。
 2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
-<img src="https://github.com/user-attachments/assets/b5408cc8-f927-4564-9822-16aa7b7236d5" alt="261004_GRADUATE (0)" width="30%">
- <img src="https://github.com/user-attachments/assets/918297a7-33f5-4bb5-ad27-0e0875e74cf3" alt="261004_SNOW_MIKU" width="30%">
- <img src="https://github.com/user-attachments/assets/e397bdcd-33c8-4351-b9df-66618970af80" alt="261004_GRADUATE (1)" width="30%">
+<img src="https://github.com/user-attachments/assets/65468f8d-1609-4c43-92fb-1ea15366466a" alt="260930_prototype" width="30%">
+ <img src="https://github.com/user-attachments/assets/e7f65155-3a3e-41f7-acee-d145ba4721b1" alt="260930_prototype" width="30%">
 
 ---
 
@@ -99,8 +97,8 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 更新情報
-- **2026/10/05 (Rev 1.2)**: `voiceS_GRADUATE` プロジェクトのカスタムフォルダを公開。一部バグ修正とアップデート。
-- **2026/10/03**: 初版リリース。SW1、CdS、CVD0によるトリガー動作確認。SPI-ADPCMサポート。
+- **2026/9/28 (Rev 1.1)**: 一部バグ修正とアップデート。
+- **2026/9/12*: 初版リリース。SW1、CdS、CVD0によるトリガー動作確認。
 
 </details>
 
