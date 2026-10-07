@@ -124,6 +124,5 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 
 - **開発者ブログ**: [PUYA電子オルゴールVer1_4 (ADPCMをサポート) - 名張市つつじが丘おもちゃ病院 ↗](https://tutujith.blog.fc2.com/blog-entry-1077.html)
 - **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ） ↗](https://blog.canpan.info/charts/archive/527)
-- **実機動作動画**: [YouTube 動作確認動画 ↗](https://youtu.be/FwJ6YM8uWrc222)
 - **開発環境・基板設計ツール**: Keil MDK uVision5 / EasyEDA STD / JLCPCB
 - **EasyEDA チュートリアル**: [ 日本語での導入チュートリアル ↗ ](https://youtu.be/f1jv_B2dU3c?si=TX5pJxuUM355UPdr)
