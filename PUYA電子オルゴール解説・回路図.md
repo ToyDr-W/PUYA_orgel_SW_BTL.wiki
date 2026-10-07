@@ -65,7 +65,7 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-  <img src="https://github.com/user-attachments/assets/3101e27d-fae7-4372-b90f-15231294b6f4" alt="基板レイアウト 表面" width="45%">
+  <img src="https://github.com/user-attachments/assets/2b3298c1-a064-44d2-983e-5943eb063c83" alt="基板レイアウト 表面" width="45%">
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
@@ -75,6 +75,7 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
   <br>
 </p>
+
 
 ### 💡 プロトタイプで面実装（SMD）の練習
 1. **手はんだ付けの練習**: 表面実装IC（PY32等）のはんだ付けには、フラックスを活用するのがコツです。
