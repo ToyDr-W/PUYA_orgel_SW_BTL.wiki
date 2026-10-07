@@ -89,7 +89,10 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 1. **手はんだ付けの練習**: 表面実装IC（PY32等）のはんだ付けには、フラックスを活用するのがコツです。
 2. **CVDチューニング**: プロジェクトのメインソースでタッチセンスの微調整が可能。
 <img src="https://github.com/user-attachments/assets/e7f65155-3a3e-41f7-acee-d145ba4721b1" alt="260929_PWM_test" width="45%">
- <img src="https://github.com/user-attachments/assets/5981b142-e56e-45d3-b08a-67aa292eb0ef" alt="261001_CVD_tuning" width="45%">
+
+
+  <a href="https://github.com/user-attachments/files/33174356/CVD_tuning_Prototype.xlsx"> <img src="https://github.com/user-attachments/assets/5981b142-e56e-45d3-b08a-67aa292eb0ef" alt="261001_CVD_tuning" width="45%"></a>
+
 
 
 <p align="center">
