@@ -80,8 +80,7 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
   <br>
 </p>
-<img width="1080" height="1080" alt="260930_prototype" src="https://github.com/user-attachments/assets/65468f8d-1609-4c43-92fb-1ea15366466a" />
-<img width="960" height="720" alt="260930_prototype" src="https://github.com/user-attachments/assets/e7f65155-3a3e-41f7-acee-d145ba4721b1" />
+
 
 ### 💡 プロトタイプで面実装（SMD）の練習
 1. **手はんだ付けの練習**: 表面実装IC（PY32等）のはんだ付けには、フラックスを活用するのがコツです。
