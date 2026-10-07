@@ -71,14 +71,14 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-  <img src="https://github.com/user-attachments/assets/dfa645a8-0c62-48e3-8ac7-ffed13b81f8a" alt="基板レイアウト 裏面" width="45%">
+  <img src="https://github.com/user-attachments/assets/63de5c29-9c4a-4214-aa15-116ae269ca57" alt="基板レイアウト 表面" width="45%">
+  <img src="https://github.com/user-attachments/assets/63de5c29-9c4a-4214-aa15-116ae269ca57" alt="基板レイアウト 裏面" width="45%">
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
   <br>
 </p>
 
 <img width="568" height="568" alt="orgel_SW_F002A_8_BTL_pcb (1)" src="https://github.com/user-attachments/assets/c7e3c0d4-2b7c-45d7-a99f-5bd0791f124b" />
-<img width="633" height="627" alt="orgel_SW_F002A_8_BTL_pcb (2)" src="https://github.com/user-attachments/assets/63de5c29-9c4a-4214-aa15-116ae269ca57" />
 
 ### 💡 プロトタイプで面実装（SMD）の練習
 1. **手はんだ付けの練習**: 表面実装IC（PY32等）のはんだ付けには、フラックスを活用するのがコツです。
