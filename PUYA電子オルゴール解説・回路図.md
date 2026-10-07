@@ -24,13 +24,11 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 
 | フォルダ・ファイル名 | 内容説明 | 主要な格納ファイル・要素 |
 | :---- | :--- | :--- |
-| **PUYA_orgel_GRADUATE_F002A** | PUYA電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ、共通ファイル置き場 |
-| ├── **orgel_GRADUATE_F002A_8/** | 8ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
-| ├── **orgel_GRADUATE_F002A_16/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
+| **orgel1_4_260929** | PUYA電子オルゴール Ver1.4 プロジェクトロケーション | 開発環境ルートフォルダ、共通ファイル置き場 |
+| ├── **orgel_SW_F002A_8_BTL/** | 8ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
+| ├── **orgel_SW_F002A_16_BTL/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
 | ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
-| └── **tool_voice/** | 音声データの変換・処理用ツール群 | `txt2asm`、`txt2c`、`wav2hex`、`wav2txt` 等と出力（Release） |
-| └── **voice_Mirrorna/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
-| └── **voiceS_GRADUATE/** | 音源データの書込み用ファイル | `xxxx.wav`、`wav2hex.bat`、`wavlist.txt` など |
+| └── **tool_song/** | 曲データのインデックス処理用ツール | `sss.bat`、`ttt.bat` など |
 | **apl_xxxx.c** | プロジェクト共通のアプリ機能ソースコード | アプリ機能別の処理ロジック |
 | **common.c** | プロジェクト共通のコア処理ソースコード | 各ピン仕様共通の処理ロジック |
 | **dev_xxxx.c** | 共通化のためのデバイス設定ソースコード | デバイス別の処理ロジック |
@@ -52,7 +50,7 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5d061bb9-e4ac-4426-93e8-1664690587ff" alt="回路図 (Circuit Schematic)" width="80%">
+  <img src="https://github.com/user-attachments/assets/f583e18f-b7db-4700-ba5c-98af3d5ab051" alt="回路図 (Circuit Schematic)" width="80%">
   <br>
   <em>▲ orgel_SW_F002A_16_SPI_BTL 回路図</em>
 </p>
