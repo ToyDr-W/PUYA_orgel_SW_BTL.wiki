@@ -55,13 +55,12 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <em>▲ orgel_SW_F002A_16_BTL 回路図</em>
   <br>
   <br>
-  <img src="https://github.com/user-attachments/assets/6af5f3b5-39c0-47ed-bab8-632e11de04d4" alt="回路図 (Circuit Schematic)" width="80%">
+  <img src="https://github.com/user-attachments/assets/6af5f3b5-39c0-47ed-bab8-632e11de04d4" alt="回路図 (Circuit Schematic)" width="40%">
+  <img src="https://github.com/user-attachments/assets/049ebd01-f73a-4e50-b94f-96e3cde50a86" alt="回路図 (Circuit Schematic)" width="40%">
   <br>
-  <em>▲ orgel_SW_F002A_8_BTL 回路図</em>
+  <em>▲ orgel_SW_F002A_8_BTL 回路図     /     ▲ 3Dイメージ</em>
 </p>
 <br>
-<img width="568" height="568" alt="orgel_SW_F002A_8_BTL_pcb (1)"  />
-<img width="633" height="627" alt="orgel_SW_F002A_8_BTL_pcb (2)" src="https://github.com/user-attachments/assets/049ebd01-f73a-4e50-b94f-96e3cde50a86" />
 
 ### 🗺 基板レイアウト (PCB Layout)
 
