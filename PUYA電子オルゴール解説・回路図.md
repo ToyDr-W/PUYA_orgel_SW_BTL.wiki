@@ -55,18 +55,18 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <em>▲ orgel_SW_F002A_16_BTL 回路図</em>
   <br>
   <br>
-  <img src="https://github.com/user-attachments/assets/6af5f3b5-39c0-47ed-bab8-632e11de04d4" alt="回路図 (Circuit Schematic)" width="40%">
-  <img src="https://github.com/user-attachments/assets/049ebd01-f73a-4e50-b94f-96e3cde50a86" alt="回路図 (Circuit Schematic)" width="40%">
+  <img src="https://github.com/user-attachments/assets/6af5f3b5-39c0-47ed-bab8-632e11de04d4" alt="回路図 (Circuit Schematic)" width="80%">
   <br>
-  <em>▲ orgel_SW_F002A_8_BTL 回路図     /     ▲ 3Dイメージ</em>
+  <em>▲ orgel_SW_F002A_8_BTL 回路図</em>
 </p>
 <br>
 
 ### 🗺 基板レイアウト (PCB Layout)
 
+
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-  <img src="https://github.com/user-attachments/assets/2b3298c1-a064-44d2-983e-5943eb063c83" alt="基板レイアウト 表面" width="45%">
+  <img src="https://github.com/user-attachments/assets/575b4ab1-3ec4-4659-802b-34ffa69fee4e" alt="基板レイアウト 表面" width="45%">
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
@@ -77,6 +77,8 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <br>
 </p>
 
+<img width="568" height="568" alt="orgel_SW_F002A_8_BTL_pcb (1)" src="https://github.com/user-attachments/assets/c7e3c0d4-2b7c-45d7-a99f-5bd0791f124b" />
+<img width="633" height="627" alt="orgel_SW_F002A_8_BTL_pcb (2)" src="https://github.com/user-attachments/assets/63de5c29-9c4a-4214-aa15-116ae269ca57" />
 
 ### 💡 プロトタイプで面実装（SMD）の練習
 1. **手はんだ付けの練習**: 表面実装IC（PY32等）のはんだ付けには、フラックスを活用するのがコツです。
