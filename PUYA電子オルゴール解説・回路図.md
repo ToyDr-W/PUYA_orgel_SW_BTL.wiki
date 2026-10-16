@@ -114,9 +114,8 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 <details>
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
-### 📄 更新情報
-- **2026/9/28 (Rev 1.1)**: 一部バグ修正とアップデート。
-- **2026/9/12*: 初版リリース。SW1、CdS、CVD0によるトリガー動作確認。
+### 📄 本リポジトリの更新情報
+- **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
 
 </details>
 
