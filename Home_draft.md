@@ -69,7 +69,7 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <em>▲ orgel_SW_F002A_16_BTL 回路図</em>
   <br>
   <br>
-  <img src="https://github.com/user-attachments/assets/6af5f3b5-39c0-47ed-bab8-632e11de04d4" alt="回路図 (Circuit Schematic)" width="80%">
+（工事中）
   <br>
   <em>▲ orgel_SW_F002A_8_BTL 回路図</em>
 </p>
@@ -85,15 +85,14 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-  <img src="https://github.com/user-attachments/assets/c7e3c0d4-2b7c-45d7-a99f-5bd0791f124b" alt="基板レイアウト 表面" width="45%">
-  <img src="https://github.com/user-attachments/assets/63de5c29-9c4a-4214-aa15-116ae269ca57" alt="基板レイアウト ３D" width="45%">
+<img width="60%" alt="orgel_F002A_8_BTL (1)" src="https://github.com/user-attachments/assets/ddab99ff-ff25-4f90-a4e1-4420157e4425" />
   <br>
-  <em>▲ 基板レイアウト表面（左：EasyEDA画面 / 右：3Dイメージ）</em>
+  <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-  <img src="https://github.com/user-attachments/assets/1dcc09d1-b760-42a4-a1a4-fe760be0ac2b" alt="基板レイアウト 裏面" width="45%">
+<img width="60%" alt="orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/e5a4342b-bf71-429c-82bc-918edfbee645" />
   <br>
-  <em>▲ 基板レイアウト裏面（メッシュGNDノイズ対策仕様）</em>
+  <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
   <br>
 </p>
 
