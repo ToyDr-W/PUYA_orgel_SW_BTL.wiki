@@ -69,9 +69,9 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <em>▲ orgel_SW_F002A_16_BTL 回路図</em>
   <br>
   <br>
-（工事中）
+<img width="80%" alt="PUYA_orgel_F002A_8_BTL" src="https://github.com/user-attachments/assets/e992f203-22f9-45e2-aa5a-08f35bba3567" />
   <br>
-  <em>▲ orgel_SW_F002A_8_BTL 回路図</em>
+  <em>▲ PUYA_orgel_F002A_8_BTL 回路図</em>
 </p>
 <br>
 
