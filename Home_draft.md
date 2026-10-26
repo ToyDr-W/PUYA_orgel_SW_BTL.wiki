@@ -64,7 +64,7 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 
 ### ⚙ 回路図 (Circuit Schematic)
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f583e18f-b7db-4700-ba5c-98af3d5ab051" alt="回路図 (Circuit Schematic)" width="80%">
+<img width="80%" alt="PUYA_orgel_F002A_BTL_16" src="https://github.com/user-attachments/assets/c63530c9-95f4-4ac8-9ff2-31c6dc243c36" />
   <br>
   <em>▲ orgel_SW_F002A_16_BTL 回路図</em>
   <br>
@@ -80,17 +80,14 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-  <img src="https://github.com/user-attachments/assets/575b4ab1-3ec4-4659-802b-34ffa69fee4e" alt="基板レイアウト 表面" width="45%">
+<img width="40%" alt="orgel_F002A_16_BTL (1)" src="https://github.com/user-attachments/assets/02ed2405-9042-4484-8050-4ce4c835dee8" />
+<img width="40%" alt="orgel_F002A_8_BTL (1)" src="https://github.com/user-attachments/assets/ddab99ff-ff25-4f90-a4e1-4420157e4425" />
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-<img width="60%" alt="orgel_F002A_8_BTL (1)" src="https://github.com/user-attachments/assets/ddab99ff-ff25-4f90-a4e1-4420157e4425" />
-  <br>
-  <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
-  <br>
-  <br>
-<img width="60%" alt="orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/e5a4342b-bf71-429c-82bc-918edfbee645" />
+<img width="40%" alt="orgel_F002A_16_BTL (2)" src="https://github.com/user-attachments/assets/2c9847e7-bce1-402e-a3c2-abe25a9b90e4" />
+<img width="40%" alt="orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/e5a4342b-bf71-429c-82bc-918edfbee645" />
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
   <br>
