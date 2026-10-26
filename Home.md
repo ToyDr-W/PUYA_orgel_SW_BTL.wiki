@@ -57,6 +57,7 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 | ├── **orgel_SW_F002A_16_BTL/** | 16ピン仕様マイコン用のプロジェクト環境 | `PY32F002.uvprojx`、`main.c`、`conf.bat` など |
 | ├── **Include/** | 共通のインクルード定義ファイル群 | 各種ヘッダーファイル（`.h`） |
 | └── **tool_song/** | 曲データのインデックス処理用ツール | `sss.bat`、`ttt.bat` など |
+| └── **voice_xxxx/** | 音声データの作成元フォルダ | `xxxx.bat`、`xxxx_IMA.bat`、`xxxx.wav` など |
 | **apl_xxxx.c** | プロジェクト共通のアプリ機能ソースコード | アプリ機能別の処理ロジック |
 | **common.c** | プロジェクト共通のコア処理ソースコード | 各ピン仕様共通の処理ロジック |
 | **dev_xxxx.c** | 共通化のためのデバイス設定ソースコード | デバイス別の処理ロジック |
