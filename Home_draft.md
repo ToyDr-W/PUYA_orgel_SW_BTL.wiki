@@ -86,7 +86,7 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-<img width="45%" alt="orgel_F002A_16_BTL (2)" src="https://github.com/user-attachments/assets/2c9847e7-bce1-402e-a3c2-abe25a9b90e4" />
+<img width="46%" alt="orgel_F002A_16_BTL (2)" src="https://github.com/user-attachments/assets/2c9847e7-bce1-402e-a3c2-abe25a9b90e4" />
 <img width="32%" alt="orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/e5a4342b-bf71-429c-82bc-918edfbee645" />
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
