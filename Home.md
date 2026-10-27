@@ -56,7 +56,8 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 <br>
   <a href="https://youtu.be/nDzyxNxgCoU?si=-bdgiRvxjjMFzNJV">
  <img src="https://github.com/user-attachments/assets/65468f8d-1609-4c43-92fb-1ea15366466a" alt="260930_prototype" width="45%">
-       <em>▶️ YouTubeで動作確認動画を再生する</em>
+ <br>
+      <em>▶️ YouTubeで動作確認動画を再生する</em>
   </a>
 </p>
 
