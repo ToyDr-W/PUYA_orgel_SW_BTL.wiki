@@ -46,6 +46,31 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 
 ---
 
+### 🛠️ 現役ドクターの皆様へ：修理報告・カルテ募集中！
+本プログラム（PUYA_orgel シリーズ）を活用し、おもちゃのマイコン換装やオルゴール化による修理（蘇生）に成功しましたら、ぜひ知見をご共有ください！
+皆様が残した1つのカルテが、全国の同志の「次の臨床」を支える大きな力になります。
+
+#### 👉 **[おもちゃ修理・マイコン換装 報告フォームからカルテを投稿する](https://github.com/ToyDr-W/PUYA_orgel_SW_BTL/issues)**
+（Issues画面右上の「New issue」ボタンをクリックし、報告フォームを選択）
+<p align="center">
+<br>
+  <a href="https://youtu.be/nDzyxNxgCoU?si=-bdgiRvxjjMFzNJV">
+ <img src="https://github.com/user-attachments/assets/65468f8d-1609-4c43-92fb-1ea15366466a" alt="260930_prototype" width="45%">
+       <em>▶️ YouTubeで動作確認動画を再生する</em>
+  </a>
+</p>
+
+---
+
+## 🛠️ 対象プロジェクト（2モデル）
+
+マイコンのPWM出力を活用したBTL駆動に対応する2つのモデルを内蔵しています。
+
+* **`orgel_SW_F002A_8_BTL`**: 省スペースな8ピンパッケージを使用し、スイッチ切り替えとBTL駆動を両立した小型おもちゃ向けモデル。
+* **`orgel_SW_F002A_16_BTL`**: 16ピンパッケージを使用し、複数スイッチやセンサー制御、LED演出などを追加しやすい拡張性の高いモデル。
+
+---
+
 ## 📂 リポジトリの構成 (格納ファイル案内)
 
 本リポジトリには、開発元である `orgel1_4` パッケージをベースとした以下のプログラムおよび設計データが格納されています。
