@@ -3,9 +3,9 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 > 💡 **Circuit Schematic Version Notice**
 > 本ページは、オリジナル開発元（名張市つつじが丘おもちゃ病院様）の更新に基づき、**「SPIフラッシュのISP書き込み」対応する最新版との共通のピン割り当て・回路図**を掲載しています。
 > 
-> ※2026年10月14日以前の初期回路（旧プロトタイプ基板など）の情報は、こちらの [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_BTL/wiki/v1.0.0_Proto) ページをご参照ください。
+> ※2026年10月31日以前の初期回路（旧プロトタイプ基板など）の情報は、こちらの [v1.0.4_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_BTL/wiki/v1.0.4_Proto) ページをご参照ください。
 > 
-> *Please refer to the [v1.0.0_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_BTL/wiki/v1.0.0_Proto) page for early circuit designs and legacy prototype boards used prior to October 14, 2026.
+> *Please refer to the [v1.0.4_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_BTL/wiki/v1.0.4_Proto) page for early circuit designs and legacy prototype boards used prior to October 31, 2026.
 >
 
 
