@@ -3,9 +3,9 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 > 💡 **Circuit Schematic Version Notice**
 > 本ページは、オリジナル開発元（名張市つつじが丘おもちゃ病院様）の更新に基づき、**「SPIフラッシュのISP書き込み」対応する最新版との共通のピン割り当て・回路図**を掲載しています。
 > 
-> ※2026年10月31日以前の初期回路（旧プロトタイプ基板など）の情報は、こちらの [v1.0.4_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_BTL/wiki/v1.0.4_Proto) ページをご参照ください。
+> ※2026年10月26日以前の初期回路（旧プロトタイプ基板など）の情報は、こちらの [v1.0.4_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_BTL/wiki/v1.0.4_Proto) ページをご参照ください。
 > 
-> *Please refer to the [v1.0.4_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_BTL/wiki/v1.0.4_Proto) page for early circuit designs and legacy prototype boards used prior to October 31, 2026.
+> *Please refer to the [v1.0.4_Proto](https://github.com/ToyDr-W/PUYA_orgel_SW_BTL/wiki/v1.0.4_Proto) page for early circuit designs and legacy prototype boards used prior to October 26, 2026.
 >
 
 
@@ -125,14 +125,17 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="44%" alt="orgel_F002A_16_BTL (1)" src="https://github.com/user-attachments/assets/02ed2405-9042-4484-8050-4ce4c835dee8" />
-<img width="32%" alt="orgel_F002A_8_BTL (1)" src="https://github.com/user-attachments/assets/ddab99ff-ff25-4f90-a4e1-4420157e4425" />
+<img width="45%" alt="v105_orgel_F002A_16_BTL (1)" src="https://github.com/user-attachments/assets/79e2b96c-f0b4-4282-8999-eb3c02b01f94" />
+<img width="45%" alt="v105_orgel_F002A_8_BTL (1)" src="https://github.com/user-attachments/assets/fb2f47c7-22f2-4e58-979a-88d3d2cc9d22" />
+  <br>
+<img width="45%" alt="v105_orgel_F002A_16_BTL (2)" src="https://github.com/user-attachments/assets/e087b6bd-2771-4051-8952-f466657b9bf7" />
+<img width="45%" alt="v105_orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/7eed528c-6f9b-44a8-9cd1-53791f53d5f0" />
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-<img width="46%" alt="orgel_F002A_16_BTL (2)" src="https://github.com/user-attachments/assets/2c9847e7-bce1-402e-a3c2-abe25a9b90e4" />
-<img width="32%" alt="orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/e5a4342b-bf71-429c-82bc-918edfbee645" />
+<img width="60%" alt="v105_orgel_F002A_16_BTL (3)" src="https://github.com/user-attachments/assets/26cc7750-9e4e-4563-9447-b9cfea746558" />
+<img width="60%" alt="v105_orgel_F002A_8_BTL (3)" src="https://github.com/user-attachments/assets/d9d1e8fb-858a-4a8d-825f-c2178848b8cc" />
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
   <br>
@@ -146,9 +149,10 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
+- **2026/11/01**: v1.0.5 基板レイアウトを修正、メッシュGND領域をマイコン系とアンプ系に2分割
 - **2026/10/26**: v1.0.4 （評価版を暫定公開） 専用の `wiki/v1.0.4_Proto` を追加
-- **2026/10/26**: v1.0.3 新版の 16ピン用の回路図・基板レイアウト例を `wiki/Home_draft` に追加更新
-- **2026/10/25**: v1.0.2 新版の 8ピン用の回路図・基板レイアウト例を `wiki/Home_draft` に追加更新
+- **2026/10/26**: v1.0.3 16ピン用の回路図・基板レイアウト例を `wiki/Home_draft` に追加更新
+- **2026/10/25**: v1.0.2 8ピン用の回路図・基板レイアウト例を `wiki/Home_draft` に追加更新
 - **2026/10/25**: v1.0.1 改版作業用フォルダ `orgel1_4_261018/`を追加、`wiki/Home_draft` にフォルダ構成を下書き
 - **2026/10/14**: v1.0.0 （GitHub開始時、安定版）
 
