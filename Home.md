@@ -125,16 +125,16 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
-<img width="45%" alt="v105_orgel_F002A_16_BTL (1)" src="https://github.com/user-attachments/assets/79e2b96c-f0b4-4282-8999-eb3c02b01f94" />
+<img width="47%" alt="v105_orgel_F002A_16_BTL (1)" src="https://github.com/user-attachments/assets/79e2b96c-f0b4-4282-8999-eb3c02b01f94" />
 <img width="33%" alt="v105_orgel_F002A_8_BTL (1)" src="https://github.com/user-attachments/assets/fb2f47c7-22f2-4e58-979a-88d3d2cc9d22" />
   <br>
-<img width="45%" alt="v105_orgel_F002A_16_BTL (2)" src="https://github.com/user-attachments/assets/e087b6bd-2771-4051-8952-f466657b9bf7" />
+<img width="47%" alt="v105_orgel_F002A_16_BTL (2)" src="https://github.com/user-attachments/assets/e087b6bd-2771-4051-8952-f466657b9bf7" />
 <img width="33%" alt="v105_orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/7eed528c-6f9b-44a8-9cd1-53791f53d5f0" />
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-<img width="45%" alt="v105_orgel_F002A_16_BTL (3)" src="https://github.com/user-attachments/assets/26cc7750-9e4e-4563-9447-b9cfea746558" />
+<img width="47%" alt="v105_orgel_F002A_16_BTL (3)" src="https://github.com/user-attachments/assets/26cc7750-9e4e-4563-9447-b9cfea746558" />
 <img width="33%" alt="v105_orgel_F002A_8_BTL (3)" src="https://github.com/user-attachments/assets/d9d1e8fb-858a-4a8d-825f-c2178848b8cc" />
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
