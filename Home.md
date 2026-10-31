@@ -114,7 +114,7 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
   <em>▲ PUYA_orgel_F002A_16_BTL 回路図</em>
   <br>
   <br>
-<img width="80%" alt="PUYA_orgel_F002A_8_BTL" src="https://github.com/user-attachments/assets/e992f203-22f9-45e2-aa5a-08f35bba3567" />
+<img width="80%" alt="PUYA_orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/43c42386-0cfa-43e6-a83b-3cd6572d580b" />
   <br>
   <em>▲ PUYA_orgel_F002A_8_BTL 回路図</em>
 </p>
@@ -126,16 +126,16 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 <p align="center">
   <!-- 表面と裏面の画像を横に並べたい場合は、2つのimgタグを連続して書きます -->
 <img width="45%" alt="v105_orgel_F002A_16_BTL (1)" src="https://github.com/user-attachments/assets/79e2b96c-f0b4-4282-8999-eb3c02b01f94" />
-<img width="45%" alt="v105_orgel_F002A_8_BTL (1)" src="https://github.com/user-attachments/assets/fb2f47c7-22f2-4e58-979a-88d3d2cc9d22" />
+<img width="30%" alt="v105_orgel_F002A_8_BTL (1)" src="https://github.com/user-attachments/assets/fb2f47c7-22f2-4e58-979a-88d3d2cc9d22" />
   <br>
 <img width="45%" alt="v105_orgel_F002A_16_BTL (2)" src="https://github.com/user-attachments/assets/e087b6bd-2771-4051-8952-f466657b9bf7" />
-<img width="45%" alt="v105_orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/7eed528c-6f9b-44a8-9cd1-53791f53d5f0" />
+<img width="30%" alt="v105_orgel_F002A_8_BTL (2)" src="https://github.com/user-attachments/assets/7eed528c-6f9b-44a8-9cd1-53791f53d5f0" />
   <br>
   <em>▲ 基板レイアウト表面（上：EasyEDA画面 / 下：3Dイメージ）</em>
   <br>
   <br>
-<img width="60%" alt="v105_orgel_F002A_16_BTL (3)" src="https://github.com/user-attachments/assets/26cc7750-9e4e-4563-9447-b9cfea746558" />
-<img width="60%" alt="v105_orgel_F002A_8_BTL (3)" src="https://github.com/user-attachments/assets/d9d1e8fb-858a-4a8d-825f-c2178848b8cc" />
+<img width="45%" alt="v105_orgel_F002A_16_BTL (3)" src="https://github.com/user-attachments/assets/26cc7750-9e4e-4563-9447-b9cfea746558" />
+<img width="45%" alt="v105_orgel_F002A_8_BTL (3)" src="https://github.com/user-attachments/assets/d9d1e8fb-858a-4a8d-825f-c2178848b8cc" />
   <br>
   <em>▲ 基板レイアウト裏面（メッシュGND仕様）</em>
   <br>
@@ -149,7 +149,7 @@ Welcome to the PUYA_orgel_SW_BTL wiki!
 <summary>クリックして詳細を展開 / Click to view details</summary>
 
 ### 📄 本リポジトリの更新情報
-- **2026/11/01**: v1.0.5 基板レイアウトを修正、メッシュGND領域をマイコン系とアンプ系に2分割
+- **2026/11/01**: v1.0.5 回路図・基板レイアウトを修正、メッシュGND領域をマイコン系とアンプ系に2分割
 - **2026/10/26**: v1.0.4 （評価版を暫定公開） 専用の `wiki/v1.0.4_Proto` を追加
 - **2026/10/26**: v1.0.3 16ピン用の回路図・基板レイアウト例を `wiki/Home_draft` に追加更新
 - **2026/10/25**: v1.0.2 8ピン用の回路図・基板レイアウト例を `wiki/Home_draft` に追加更新
